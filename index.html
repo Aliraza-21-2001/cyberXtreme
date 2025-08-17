@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House Navbar</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-image">
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <!-- Logo + Text -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/logo.png" width="190" height="mx-auto" alt="internet" class="main-logo">
+
+      </a>
+
+      <!-- Mobile toggle -->
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">MENU</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">BLOG</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">SHOP</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+        </ul>
+
+        <!-- Cart -->
+        <div class="cart-icon">
+          <i class="bi bi-cart text-white fs-4"></i>
+          <span class="cart-badge">1</span>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="container text-center mt-6 ">
+    <h1 class=" my-text my-pt"><span id="typewriter"></span></h1>
+    <p class="text-white mt-3">Experience the fast internet like never before.</p>
+    <div class="d-flex justify-content-center mt-4">
+      <a href="#" class="btn btn-primary me-3">Get Started</a>
+      <a href="#" class="btn btn-secondary">Learn More</a>
+  </div>
+
+<!-- Footer -->
+ <div class="container mb-0" style="width: 100%; background-color: rgba(0, 0, 0, 0.8);">
+   <div class="container">
+     <div class="row gy-3 text-center text-md-start">
+
+       <!-- Column 1 -->
+       <div class="col-md-4">
+        <div class="d-flex flex-column align-items-center align-items-md-start">
+          <i class="bi bi-telephone-fill text-warning fs-0 mb-0"></i>
+          <h6 class="fw-bold mb-0">000 (123) 456 7890</h6>
+          <p class="mb-0 small text-secondary">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, sed.
+          </p>
+        </div>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="col-md-4">
+        <div class="d-flex   flex-column align-items-center align-items-md-start">
+          <i class="bi bi-geo-alt-fill text-warning fs-0 mb-0"></i>
+          <h6 class="fw-bold mb-1">123 Main Street</h6>
+          <p class="mb-0 small text-secondary">
+            203 Fake St. Mountain View, San Francisco, California, USA
+          </p>
+        </div>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="col-md-4">
+        <div class="d-flex flex-column align-items-center align-items-md-start">
+          <i class="bi bi-clock-fill text-warning fs-0 mb-0"></i>
+          <h6 class="fw-bold mb-0">Open Monday - Friday</h6>
+          <p class="mb-0 small text-secondary">
+            Please Join Us, We are Available → 8:00am - 9:00pm
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <hr class="border-warning my-4">
+
+    <!-- Bottom text -->
+    <div class="text-center small text-secondary">
+      &copy; 2025 Coffee House. All Rights Reserved.
+    </div>
+  </div>
+ </div>
+ 
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="typewriter.js"></script>
+</body>
+</html>
